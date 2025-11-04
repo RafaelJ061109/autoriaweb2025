@@ -38,7 +38,7 @@ header nav a {
 }
 
 main {
-  max-width: 700px;
+  max-width: 1200px;
   margin: 40px auto;
   padding: 0 20px;
 }
@@ -125,7 +125,13 @@ hr {
   text-decoration: none;
   display: flex;
   padding-left: 327px;
+  justify-content: center;
 }
 h3{
     padding-left: 42px;
+}
+.img{
+    display: flex;
+    gap: 15px;
+    justify-content: start;
 }
