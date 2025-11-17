@@ -4,15 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Simão celerado - História</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="corinthians.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
+
   <header>
     <div class="logo">
-      <h1><span>ahistória</span> <small>está nos detalhes</small></h1>
+      <h1>o história</h1>
+      <small>está nos detalhes</small>
     </div>
     <nav>
       <a href="#">O BLOG</a>
@@ -21,18 +23,25 @@
   </header>
 
   <main>
-    <article>
+
+    <article class="main-article">
+
       <h2>
         <span class="quote">❝</span>
-        Simão celerado: do nascimento à morte da <span class="line">democracia (VI) – o caso Alan Gideon</span>
+        Simão celerado: do nascimento à morte da democracia (VI) – o caso Alan Gideon
       </h2>
-      <p class="author">por <strong class="name">Sérgio Trindade</strong> foi publicado em <time>16.out.2018</time> <span class="tag">10+</span></p>
 
-      <p class="content">
-        Filho de Jacinto de Souza Rojão, um dos mais queridos funcionários da Escola Federal de Educação, Ciência, Filosofia e Tecnologia do Rio das Mortes (EFEFCTRM), Alan Gideon assumiu vaga de concurso, como administrador...
+      <p class="author">
+        por <strong class="name">Sérgio Trindade</strong>, publicado em <time>16.out.2018</time>
+        <span class="tag">10+</span>
       </p>
 
-      <a href="#" class="continue">Continue lendo</a>
+      <p class="content">
+        Filho de Jacinto de Souza Rojão, um dos mais queridos funcionários da Escola Federal
+        de Educação, Ciência, Filosofia e Tecnologia do Rio das Mortes...
+      </p>
+
+      <a href="#" class="continue">Continue lendo →</a>
 
       <hr>
 
@@ -47,8 +56,125 @@
         </div>
         <a href="#" class="see-all">Ver todas as categorias</a>
       </section>
-      <section class="img">
-        <img src="img/galeria-img-1.png" alt=""><img src="img/galeria-img-2.png" alt=""><img src="img/galeria-img-3.png" alt=""><img src="img/Group 89.png" alt=""><img src="img/galeria-video-2.png" alt="">
+
+      <section class="gallery">
+        <h3>Galeria de fotos</h3>
+
+        <div class="gallery-grid">
+          <div class="photo-card">
+            <img src="img/galeria-img-1.png" alt="">
+            <p>Carnaval de máscaras em Veneza consolidou uma tradição histórica.</p>
+          </div>
+
+          <div class="photo-card">
+            <img src="img/galeria-img-2.png" alt="">
+            <p>As máscaras deram o tom em diversos carnavais pelo mundo.</p>
+          </div>
+
+          <div class="photo-card">
+            <img src="img/galeria-img-3.png" alt="">
+            <p>Em Olinda, o carnaval foi multicolorido.</p>
+          </div>
+        </div>
+
+        <a href="#" class="more-link">mais fotos →</a>
       </section>
+
+      <section class="videos">
+        <h3>& Vídeos</h3>
+
+        <div class="gallery-grid">
+
+          <div class="video-card">
+            <img src="img/galeria-video-1.png" alt="">
+            <div class="play-btn">▶</div>
+            <p>No Rio, máscaras deram tom ao carnaval de pandemia.</p>
+          </div>
+
+          <div class="video-card">
+            <img src="img/galeria-video-2.png" alt="">
+            <p>A seu modo, carnaval chinês manteve tradições.</p>
+          </div>
+
+        </div>
+
+        <a href="#" class="more-link">mais vídeos →</a>
+      </section>
+
+      <hr>
+
+      <section class="posts">
+        <h3>Últimos posts</h3>
+
+        <div class="post-list">
+
+          <div class="post-item">
+            <h4>Filho de Jacinto de Souza Rojão, um dos mais queridos funcionários...</h4>
+            <p class="meta">Publicado em 26.out.2020 — em <strong>Crônicas e Contos</strong> <span class="tag">10+</span></p>
+          </div>
+
+          <div class="post-item">
+            <h4>Filho de Jacinto de Souza Rojão, um dos mais queridos funcionários...</h4>
+            <p class="meta">Publicado em 26.out.2020 — em <strong>Crônicas e Contos</strong> <span class="tag">10+</span></p>
+          </div>
+
+          <div class="post-item">
+            <h4>Filho de Jacinto de Souza Rojão, um dos mais queridos funcionários...</h4>
+            <p class="meta">Publicado em 26.out.2020 — em <strong>Crônicas e Contos</strong> <span class="tag">10+</span></p>
+          </div>
+
+        </div>
+
+        <a class="see-all" href="#">Ver todas as notícias</a>
+      </section>
+
+      <section class="series">
+        <h3>SÉRIES DE POSTS</h3>
+
+        <div class="series-grid">
+
+          <div class="series-card">
+            <h4>A Escola e a estupidez</h4>
+            <small>Última publicação – 21.jun.2021</small>
+          </div>
+
+          <div class="series-card">
+            <h4>Entrevista com Luiz Alves de Melo</h4>
+            <small>Última publicação – 21.jun.2021</small>
+          </div>
+
+          <div class="series-card">
+            <h4>A tabelinha Almério–Amador</h4>
+            <small>Última publicação – 21.ago.2021</small>
+          </div>
+
+          <div class="series-card">
+            <h4>A zezoficação do Protagonista</h4>
+            <small>Última publicação – 21.ago.2021</small>
+          </div>
+
+        </div>
+
+        <a class="see-all" href="#">Acessar todas as coletâneas</a>
+      </section>
+
     </article>
+
   </main>
+
+  <footer>
+    <div class="footer-logo">
+      <h2>o história</h2>
+      <p>por Sérgio Trindade</p>
+    </div>
+
+    <nav class="footer-nav">
+      <a href="#">O BLOG</a>
+      <a href="#">DOWNLOADS</a>
+      <a href="#">VÍDEOS</a>
+      <a href="#">FOTOS</a>
+    </nav>
+  </footer>
+
+</body>
+</html>
